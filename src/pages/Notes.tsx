@@ -771,12 +771,12 @@ export default function Notes() {
 
         <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-6 sm:px-6 lg:flex-row lg:items-start lg:gap-10 lg:px-8 lg:py-10">
           {/* ─── Main ────────────────────────────────────────────── */}
-          <motion.main layout="position" transition={{ layout: { type: "spring", stiffness: 280, damping: 30 } }} className="min-w-0 flex-1">
+          <main className="min-w-0 flex-1">
             {/* Header (desktop) */}
             <header className="mb-6">
               <div className="flex items-end justify-between gap-4">
                 <div className="min-w-0">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">{viewLabel}</p>
+                  <p className="continuum-page-eyebrow text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">{viewLabel}</p>
                   <h1 className="continuum-page-title mt-1">{t("notes_title")}</h1>
                 </div>
                 <div className="hidden flex-wrap items-center justify-end gap-2 lg:flex">
@@ -1114,7 +1114,7 @@ export default function Notes() {
                 })}
               </div>
             )}
-          </motion.main>
+          </main>
           <AnimatePresence initial={false}>
             {desktopSidebarOpen && (
               <motion.aside

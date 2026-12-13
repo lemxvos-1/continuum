@@ -371,7 +371,7 @@ export function TimeTrackingList({
 
                 {/* Gaveta apenas para atividades */}
                 {!isProject && isOpen && (
-                  <div className="mb-3 rounded-2xl bg-card/40 p-4 sm:p-6">
+                  <div className="mb-3 rounded-2xl bg-secondary/60 p-4 sm:p-6">
                     <div className="grid gap-4">
                       <ActivityCompletionCalendar
                         entityId={entity.id}

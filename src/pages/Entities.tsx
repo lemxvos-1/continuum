@@ -290,11 +290,11 @@ export default function Entities() {
             <header className="mb-6">
               <div className="flex items-end justify-between gap-4">
                 <div className="min-w-0">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+                  <p className="continuum-page-eyebrow text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
                     {selectedType ? (t(`entities_type_${selectedType}`) ?? typeLabels[selectedType]) : t("entities_allAtoms")}
                   </p>
                   <h1 className="continuum-page-title mt-1">{t("entities_title")}</h1>
-                  <p className="mt-2 text-sm text-muted-foreground">{t("entities_tagline")}</p>
+                  <p className="hidden mt-2 text-sm text-muted-foreground lg:block">{t("entities_tagline")}</p>
                 </div>
                 <div className="hidden flex-wrap items-center justify-end gap-2 lg:flex">
                   <Button

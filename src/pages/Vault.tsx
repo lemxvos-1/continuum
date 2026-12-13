@@ -98,7 +98,7 @@ function ImageThumb({ file, name, onDelete, onRename, onOpen }: {
   const { url, error } = useBlobUrl(file.id);
   const { t, language } = useLanguage();
   return (
-    <Card variant="subtle" className="group relative cursor-zoom-in overflow-hidden border-border/10 bg-background/80 aspect-square p-0 transition-colors hover:border-border/10" onClick={() => onOpen(file)}>
+    <Card variant="subtle" className="group relative cursor-zoom-in overflow-hidden border-border/10 aspect-square p-0 transition-colors hover:border-border/10" onClick={() => onOpen(file)}>
       {error ? (
         <div className="flex items-center justify-center h-full text-[11px] text-red-400/70 font-mono">{t("gr_vault_error_generic")}</div>
       ) : url ? (
@@ -128,7 +128,7 @@ function AudioPlayer({ file, name, onDelete, onRename }: {
   const { url, error } = useBlobUrl(file.id);
   const { t } = useLanguage();
   return (
-    <Card variant="subtle" className="group relative flex flex-col justify-between border-border/10 bg-background/80 p-4 transition-colors hover:border-border/10">
+    <Card variant="subtle" className="group relative flex flex-col justify-between border-border/10 p-4 transition-colors hover:border-border/10">
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0 flex-1">
           <p className="text-sm font-serif text-foreground/80 truncate group-hover:text-white transition-colors">{name}</p>
@@ -157,7 +157,7 @@ function PdfCard({ file, name, onDelete, onRename, onOpen }: {
   const { url, error } = useBlobUrl(file.id);
   const { t } = useLanguage();
   return (
-    <Card variant="subtle" className="border-border/10 bg-background/80 overflow-hidden flex flex-col p-0 transition-colors hover:border-border/10 group">
+    <Card variant="subtle" className="border-border/10 overflow-hidden flex flex-col p-0 transition-colors hover:border-border/10 group">
       <button type="button" onClick={() => onOpen(file)} className="aspect-[4/3] bg-black/40 relative overflow-hidden border-b border-border/10 flex items-center justify-center">
         {error ? (
           <div className="text-[11px] font-mono text-red-400/60">{t("gr_vault_error_generic")}</div>
@@ -329,17 +329,16 @@ export default function Vault() {
       <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
         <main className="min-w-0 flex-1">
           
-          {/* Cabeçalho (desktop) — no mobile o título vem do AppLayout */}
-          <header className="mb-8 hidden lg:block">
+          <header className="mb-8">
             <div className="min-w-0">
-              <p className="text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
+              <p className="continuum-page-eyebrow text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
                 {t("gr_vault_title")}
               </p>
               <h1 className="continuum-page-title mt-1">
                 {t("vault_title")}
               </h1>
             </div>
-            <p className="mt-3 text-sm text-muted-foreground">
+            <p className="hidden mt-3 text-sm text-muted-foreground lg:block">
               {t("gr_vault_subtitle")}
             </p>
           </header>

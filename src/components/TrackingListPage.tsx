@@ -35,11 +35,11 @@ export function TrackingListPage({ kind }: { kind: "PROJECT" | "ACTIVITY" }) {
           <header className="mb-6">
             <div className="flex items-end justify-between gap-4">
               <div className="min-w-0">
-                <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+                <p className="continuum-page-eyebrow text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
                   {kind === "PROJECT" ? t("tm_project") : t("tm_activity")}
                 </p>
                 <h1 className="continuum-page-title mt-1">{t(`${p}_title`)}</h1>
-                <p className="mt-2 text-sm text-muted-foreground">{t(`${p}_subtitle`)}</p>
+                <p className="hidden mt-2 text-sm text-muted-foreground lg:block">{t(`${p}_subtitle`)}</p>
               </div>
               <Button
                 className="hidden lg:inline-flex h-11 gap-2 rounded-xl bg-primary px-4 text-[14px] font-medium text-primary-foreground shadow-sm transition-colors hover:bg-primary/90"

@@ -61,10 +61,10 @@
     --background: 0 0% 0%;
     --foreground: 45 12% 90%;
 
-    --card: 0 0% 5%;
+    --card: 0 0% 9%;
     --card-foreground: 45 12% 90%;
 
-    --popover: 0 0% 9%;
+    --popover: 0 0% 13%;
     --popover-foreground: 45 12% 90%;
 
     --primary: 45 25% 94%;
@@ -110,7 +110,7 @@
     --bento-hover-shadow: 0 0% 100% / 0.04;
     --bento-gradient-via: 0 0% 100% / 0.02;
 
-    --popup-background: 0 0% 5%;
+    --popup-background: 0 0% 9%;
     --popup-foreground: 45 12% 90%;
     --popup-muted: 45 4% 62%;
     --popup-border: 0 0% 100% / 0.06;
@@ -156,7 +156,7 @@
     --primary: 40 10% 14%;
     --primary-foreground: 43.6 26.8% 92%;
 
-    --secondary: 43 23% 87%;
+    --secondary: 43 23% 94%;
     --secondary-foreground: 40 10% 14%;
 
     --muted: 43 19% 89%;
@@ -315,6 +315,9 @@
 @layer components {
   .continuum-page-title {
     @apply text-[32px] font-semibold leading-tight tracking-tight text-foreground lg:text-[40px];
+  }
+  .continuum-page-eyebrow {
+    @apply hidden lg:block;
   }
   .continuum-list {
     @apply overflow-hidden rounded-2xl bg-card px-4;

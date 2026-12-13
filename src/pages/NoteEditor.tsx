@@ -802,19 +802,19 @@ export default function NoteEditor() {
                 <span>{t("ed_note_metadata")}</span>
               </div>
               <div className="grid gap-3 sm:grid-cols-2">
-                <Card variant="subtle" className="border border-border/5 bg-background/40 p-3 backdrop-blur-xl">
+                <Card variant="subtle" className="border border-border/5 bg-secondary/60 p-3 backdrop-blur-xl">
                   <p className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">{t("ed_score")}</p>
                   <p className="mt-2 text-sm font-medium text-foreground">{noteScore.toFixed(1)}</p>
                 </Card>
-                <Card variant="subtle" className="border border-border/5 bg-background/40 p-3 backdrop-blur-xl">
+                <Card variant="subtle" className="border border-border/5 bg-secondary/60 p-3 backdrop-blur-xl">
                   <p className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">{t("ed_mentions")}</p>
                   <p className="mt-2 text-sm font-medium text-foreground">{mentionCounts.total}</p>
                 </Card>
-                <Card variant="subtle" className="border border-border/5 bg-background/40 p-3 backdrop-blur-xl">
+                <Card variant="subtle" className="border border-border/5 bg-secondary/60 p-3 backdrop-blur-xl">
                   <p className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">{t("ed_entities")}</p>
                   <p className="mt-2 text-sm font-medium text-foreground">{note?.entityIds?.length ?? 0}</p>
                 </Card>
-                <Card variant="subtle" className="border border-border/5 bg-background/40 p-3 backdrop-blur-xl">
+                <Card variant="subtle" className="border border-border/5 bg-secondary/60 p-3 backdrop-blur-xl">
                   <p className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">{t("ed_characters")}</p>
                   <p className="mt-2 text-sm font-medium text-foreground">{characterCount}</p>
                 </Card>

@@ -60,9 +60,9 @@ export default function Trash() {
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-12 lg:py-16">
         <header className="mb-8 flex items-end justify-between gap-4 border-b border-border/10 pb-4">
           <div className="min-w-0">
-            <p className="text-[10px] uppercase tracking-[0.32em] text-muted-foreground">{s.eyebrow}</p>
+            <p className="continuum-page-eyebrow text-[10px] uppercase tracking-[0.32em] text-muted-foreground">{s.eyebrow}</p>
             <h1 className="mt-2 font-serif text-4xl tracking-tight text-foreground sm:text-5xl">{s.title}</h1>
-            <p className="mt-2 text-sm text-muted-foreground">{s.sub}</p>
+            <p className="hidden mt-2 text-sm text-muted-foreground lg:block">{s.sub}</p>
           </div>
           {!!items.length && (
             <Button variant="outline" size="sm" onClick={() => setEmptyOpen(true)} className="shrink-0 rounded-xl border-border/10 bg-foreground/[0.03] text-foreground/80 hover:bg-foreground/[0.03] hover:text-red-300">
