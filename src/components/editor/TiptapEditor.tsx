@@ -704,8 +704,14 @@ export const TiptapEditor = forwardRef<TiptapEditorHandle, Props>(
     useEffect(() => {
       if (!editor) return;
       editor.setEditable(editable);
-      const dom = editor.view?.dom as HTMLElement | undefined;
-      dom?.classList.toggle("is-readonly", !editable);
+      // TipTap exposes a throwing view proxy until EditorContent mounts.
+      const syncReadOnlyClass = () => {
+        if (editor.isDestroyed || !editor.isInitialized) return;
+        editor.view.dom.classList.toggle("is-readonly", !editable);
+      };
+      editor.on("create", syncReadOnlyClass);
+      syncReadOnlyClass();
+      return () => { editor.off("create", syncReadOnlyClass); };
     }, [editor, editable]);
 
     // Checklist toggling (including read-only mode) is handled by the

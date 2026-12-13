@@ -89,8 +89,8 @@ type RowIcon = ComponentType<{ className?: string }>;
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <section className="space-y-4 border-t border-border/10 pt-6 first:border-t-0 first:pt-0">
-      <h2 className="font-serif text-xl text-foreground">{title}</h2>
+    <section className="space-y-4 rounded-2xl bg-card p-5">
+      <h2 className="text-lg font-semibold tracking-tight text-foreground">{title}</h2>
       <div>{children}</div>
     </section>
   );

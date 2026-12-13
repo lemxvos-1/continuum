@@ -433,14 +433,14 @@ export default function Insights() {
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
                     placeholder={t("ins_searchAmong", { n: counts.all }) || `Search among ${counts.all} signals…`}
-                    className="h-12 w-full rounded-2xl bg-accent pl-11 text-[15px] placeholder:italic placeholder:text-muted-foreground"
+                    className="h-11 w-full rounded-xl bg-muted pl-11 text-[16px] placeholder:text-muted-foreground"
                   />
                 </div>
                 <Button
                   type="button"
                   variant="ghost"
                   size="icon"
-                  className="h-12 w-12 shrink-0 rounded-2xl bg-accent"
+                  className="h-11 w-11 shrink-0 rounded-xl bg-muted"
                   onClick={() => load(true)}
                   disabled={refreshing}
                   aria-label={t("ins_refresh")}

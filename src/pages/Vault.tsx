@@ -326,7 +326,7 @@ export default function Vault() {
 
   return (
     <AppLayout>
-      <div className="mx-auto max-w-6xl px-6 py-5 lg:px-12 lg:py-10">
+      <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
         <main className="min-w-0 flex-1">
           
           {/* Cabeçalho (desktop) — no mobile o título vem do AppLayout */}
@@ -335,7 +335,7 @@ export default function Vault() {
               <p className="text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
                 {t("gr_vault_title")}
               </p>
-              <h1 className="mt-2 font-serif text-5xl tracking-tight text-foreground">
+              <h1 className="continuum-page-title mt-1">
                 {t("vault_title")}
               </h1>
             </div>

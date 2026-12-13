@@ -40,7 +40,7 @@ interface EntityData { id: string; title: string; type: string; description?: st
 
 interface RelatedNote { id: string; title: string; createdAt: string; updatedAt: string; entityIds?: string[] }
 
-const entityTitleClassName = "w-full min-w-0 font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-5xl";
+const entityTitleClassName = "continuum-page-title w-full min-w-0";
 
 function DetailStat({ label, value, icon: Icon }: { label: string; value: string | number; icon: typeof Calendar }) {
   return (
@@ -452,14 +452,14 @@ export default function EntityDetail() {
 
   return (
     <AppLayout>
-      <div className="mx-auto w-full max-w-6xl px-4 py-5 sm:px-6 sm:py-8 lg:px-10 lg:py-10">
+      <div className="mx-auto w-full max-w-6xl px-4 py-5 sm:px-6 sm:py-8 lg:px-8 lg:py-10">
         {/* Top bar */}
-        <div className="mb-6 flex items-center justify-between gap-2">
+        <div className="mb-6 flex min-h-11 items-center justify-between gap-2">
           <Button
             variant="quiet"
             size="sm"
             onClick={() => (window.history.length > 1 ? navigate(-1) : navigate("/entities"))}
-            className="h-auto rounded-full px-3 py-1.5"
+            className="h-11 rounded-xl px-3"
           >
             <ArrowLeft className="h-3.5 w-3.5" /> {t("ent_back")}
           </Button>
@@ -584,7 +584,7 @@ export default function EntityDetail() {
             {(isProject || isHabit) && linksColumn}
 
             <EntitySection title={t("ent_section_details")}>
-              <div className="divide-y divide-border/10">
+              <div className="continuum-list divide-y divide-border/10">
                 <div className="flex min-h-16 items-center gap-4 py-3">
                   <EntityTypeIcon type={entity.type} className="h-5 w-5 shrink-0 text-muted-foreground" />
                   <span className="min-w-0 flex-1 text-sm font-medium text-foreground/80">{t("ent_type")}</span>
