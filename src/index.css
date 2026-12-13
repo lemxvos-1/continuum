@@ -16,16 +16,16 @@
     --bg-base: #000000;
     --graph-node: #ffffff;
     --graph-muted: #454545;
-    --bg-surface: #0D0D0D;
-    --bg-surface-2: #161616;
-    --bg-hover: #212121;
-    --bg-active: #292929;
+    --bg-surface: #0E0E0E;
+    --bg-surface-2: #171717;
+    --bg-hover: #222222;
+    --bg-active: #2D2D2D;
     --bg-selected: rgba(243, 241, 235, 0.08);
 
     --text-primary: #EAE8E2;
-    --text-secondary: #A3A19B;
-    --text-tertiary: #726F69;
-    --text-disabled: #4D4B47;
+    --text-secondary: #A9A7A1;
+    --text-tertiary: #8A8780;
+    --text-disabled: #55534F;
     --text-on-accent: #0B0A09;
 
     --accent-solid: #F3F1EB;
@@ -35,7 +35,7 @@
 
     --success-color: #3DD68C;
     --warning-color: #E8B14D;
-    --danger-color: #F0616D;
+    --danger-color: #F4727C;
     --info-color: #5BA8F0;
 
     --radius-sm: 8px;
@@ -59,63 +59,63 @@
 
     /* --- shadcn bridge (HSL) --- */
     --background: 0 0% 0%;
-    --foreground: 45 12% 90%;
+    --foreground: 45 16% 90.2%;
 
-    --card: 0 0% 9%;
-    --card-foreground: 45 12% 90%;
+    --card: 0 0% 5.49%;
+    --card-foreground: 45 16% 90.2%;
 
-    --popover: 0 0% 13%;
-    --popover-foreground: 45 12% 90%;
+    --popover: 0 0% 9.02%;
+    --popover-foreground: 45 16% 90.2%;
 
-    --primary: 45 25% 94%;
+    --primary: 45 25% 93.73%;
     --primary-foreground: 30 12% 4%;
 
-    --secondary: 0 0% 13%;
-    --secondary-foreground: 45 12% 90%;
+    --secondary: 0 0% 13.33%;
+    --secondary-foreground: 45 16% 90.2%;
 
-    --muted: 0 0% 9%;
-    --muted-foreground: 45 4% 62%;
+    --muted: 0 0% 9.02%;
+    --muted-foreground: 45 4.44% 64.71%;
 
-    --accent: 0 0% 13%;
-    --accent-foreground: 45 12% 90%;
+    --accent: 0 0% 13.33%;
+    --accent-foreground: 45 16% 90.2%;
 
-    --destructive: 355 82% 66%;
+    --destructive: 355.4 85.53% 70.2%;
     --destructive-foreground: 30 12% 4%;
 
     /* Solid channels keep Tailwind opacity modifiers valid (border-border/10). */
-    --border: 0 0% 100%;
-    --input: 0 0% 100%;
-    --ring: 45 25% 94% / 0.38;
+    --border: 45 16% 90.2%;
+    --input: 45 16% 90.2%;
+    --ring: 45 25% 93.73% / 0.38;
 
     --radius: 0.75rem;
 
     --sidebar-background: 0 0% 0%;
-    --sidebar-foreground: 45 4% 62%;
-    --sidebar-primary: 45 25% 94%;
+    --sidebar-foreground: 45 4.44% 64.71%;
+    --sidebar-primary: 45 25% 93.73%;
     --sidebar-primary-foreground: 30 12% 4%;
-    --sidebar-accent: 0 0% 13%;
-    --sidebar-accent-foreground: 45 12% 90%;
-    --sidebar-border: 0 0% 100%;
-    --sidebar-ring: 45 25% 94% / 0.38;
+    --sidebar-accent: 0 0% 13.33%;
+    --sidebar-accent-foreground: 45 16% 90.2%;
+    --sidebar-border: 45 16% 90.2%;
+    --sidebar-ring: 45 25% 93.73% / 0.38;
 
-    --success: 154 66% 54%;
+    --success: 151 65.11% 53.92%;
     --success-foreground: 30 12% 4%;
-    --warning: 39 78% 61%;
+    --warning: 38.7 77.11% 60.59%;
     --warning-foreground: 30 12% 4%;
-    --info: 209 83% 65%;
+    --info: 209 83.24% 64.9%;
     --info-foreground: 30 12% 4%;
 
-    --bento-dot: 0 0% 100% / 0.015;
-    --bento-border: 0 0% 100% / 0.06;
-    --bento-hover-shadow: 0 0% 100% / 0.04;
-    --bento-gradient-via: 0 0% 100% / 0.02;
+    --bento-dot: 45 16% 90.2% / 0.015;
+    --bento-border: 45 16% 90.2% / 0.06;
+    --bento-hover-shadow: 45 16% 90.2% / 0.04;
+    --bento-gradient-via: 45 16% 90.2% / 0.02;
 
-    --popup-background: 0 0% 9%;
-    --popup-foreground: 45 12% 90%;
-    --popup-muted: 45 4% 62%;
-    --popup-border: 0 0% 100% / 0.06;
+    --popup-background: 0 0% 9.02%;
+    --popup-foreground: 45 16% 90.2%;
+    --popup-muted: 45 4.44% 64.71%;
+    --popup-border: 45 16% 90.2% / 0.06;
     --scrim: 0 0% 0%;
-    --notification-neutral: 0 0% 100%;
+    --notification-neutral: 45 16% 90.2%;
     --notification-shadow: 0 12px 36px hsl(0 0% 0% / 0.35);
   }
 
@@ -124,85 +124,168 @@
   .light {
     color-scheme: light;
 
-    --bg-base: #F0EDE5;
+    --bg-base: #FFFFFF;
     --graph-node: #141414;
     --graph-muted: #b7b7b7;
-    --bg-surface: #F8F6F0;
-    --bg-surface-2: #E8E4DA;
-    --bg-hover: #E2DED3;
-    --bg-active: #D8D3C7;
-    --bg-selected: rgba(38, 36, 31, 0.07);
+    --bg-surface: #F5F5F4;
+    --bg-surface-2: #EFEFED;
+    --bg-hover: #ECECEA;
+    --bg-active: #E1E1DE;
+    --bg-selected: rgba(26, 25, 23, 0.07);
 
-    --text-primary: #26241F;
-    --text-secondary: #5F5B52;
-    --text-tertiary: #817C72;
-    --text-disabled: #ADA89D;
-    --text-on-accent: #F0EDE5;
+    --text-primary: #1A1917;
+    --text-secondary: #53514C;
+    --text-tertiary: #6B6862;
+    --text-disabled: #A6A39D;
+    --text-on-accent: #FFFFFF;
 
-    --accent-solid: #26241F;
-    --accent-hover: #11100E;
-    --accent-soft: rgba(38, 36, 31, 0.08);
-    --accent-ring: rgba(38, 36, 31, 0.3);
+    --accent-solid: #1A1917;
+    --accent-hover: #33322F;
+    --accent-soft: rgba(26, 25, 23, 0.08);
+    --accent-ring: rgba(26, 25, 23, 0.3);
 
-    --background: 43.6 26.8% 92%;
-    --foreground: 40 10% 14%;
+    --success-color: #0B6E3F;
+    --warning-color: #835500;
+    --danger-color: #B91C2B;
+    --info-color: #1560AD;
 
-    --card: 45 31% 96%;
-    --card-foreground: 40 10% 14%;
+    --background: 0 0% 100%;
+    --foreground: 40 6.12% 9.61%;
 
-    --popover: 45 31% 97%;
-    --popover-foreground: 40 10% 14%;
+    --card: 60 4.76% 95.88%;
+    --card-foreground: 40 6.12% 9.61%;
 
-    --primary: 40 10% 14%;
-    --primary-foreground: 43.6 26.8% 92%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 40 6.12% 9.61%;
 
-    --secondary: 43 23% 94%;
-    --secondary-foreground: 40 10% 14%;
+    --primary: 40 6.12% 9.61%;
+    --primary-foreground: 0 0% 100%;
 
-    --muted: 43 19% 89%;
-    --muted-foreground: 38 7% 40%;
+    --secondary: 60 5% 92.16%;
+    --secondary-foreground: 40 6.12% 9.61%;
 
-    --accent: 43 23% 87%;
-    --accent-foreground: 40 10% 14%;
+    --muted: 60 4.76% 95.88%;
+    --muted-foreground: 42.9 4.4% 31.18%;
 
-    --destructive: 355 70% 48%;
+    --accent: 60 5% 92.16%;
+    --accent-foreground: 40 6.12% 9.61%;
+
+    --destructive: 354.3 73.71% 41.76%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 40 10% 14%;
-    --input: 40 10% 14%;
-    --ring: 40 10% 14% / 0.3;
+    --border: 40 6.12% 9.61%;
+    --input: 40 6.12% 9.61%;
+    --ring: 40 6.12% 9.61% / 0.3;
 
-    --sidebar-background: 43.6 26.8% 92%;
-    --sidebar-foreground: 38 7% 40%;
-    --sidebar-primary: 40 10% 14%;
-    --sidebar-primary-foreground: 43.6 26.8% 92%;
-    --sidebar-accent: 43 23% 87%;
-    --sidebar-accent-foreground: 40 10% 14%;
-    --sidebar-border: 40 10% 14%;
-    --sidebar-ring: 40 10% 14% / 0.3;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 42.9 4.4% 31.18%;
+    --sidebar-primary: 40 6.12% 9.61%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 60 5% 92.16%;
+    --sidebar-accent-foreground: 40 6.12% 9.61%;
+    --sidebar-border: 40 6.12% 9.61%;
+    --sidebar-ring: 40 6.12% 9.61% / 0.3;
 
-    --success: 154 60% 34%;
-    --warning: 39 70% 40%;
-    --info: 209 70% 45%;
+    --success: 151.5 81.82% 23.73%;
+    --warning: 38.9 100% 25.69%;
+    --info: 210.4 78.35% 38.04%;
 
-    --bento-dot: 40 10% 14% / 0.035;
-    --bento-border: 40 10% 14% / 0.09;
-    --bento-hover-shadow: 40 10% 14% / 0.06;
-    --bento-gradient-via: 40 10% 14% / 0.025;
+    --bento-dot: 40 6.12% 9.61% / 0.035;
+    --bento-border: 40 6.12% 9.61% / 0.09;
+    --bento-hover-shadow: 40 6.12% 9.61% / 0.06;
+    --bento-gradient-via: 40 6.12% 9.61% / 0.025;
 
-    --popup-background: 45 31% 97%;
-    --popup-foreground: 40 10% 14%;
-    --popup-muted: 38 7% 40%;
-    --popup-border: 40 10% 14% / 0.1;
-    --notification-neutral: 40 10% 14%;
-    --notification-shadow: 0 12px 36px hsl(40 10% 14% / 0.14);
+    --popup-background: 0 0% 100%;
+    --popup-foreground: 40 6.12% 9.61%;
+    --popup-muted: 42.9 4.4% 31.18%;
+    --popup-border: 40 6.12% 9.61% / 0.1;
+    --notification-neutral: 40 6.12% 9.61%;
+    --notification-shadow: 0 12px 36px hsl(40 6.12% 9.61% / 0.14);
 
   }
 
   .dark.theme-charcoal {
-    --bg-base: #080808;
-    --background: 0 0% 3.14%;
-    --sidebar-background: 0 0% 3.14%;
+    --bg-base: #161616;
+    --graph-node: #EDEBE5;
+    --graph-muted: #4A4A4A;
+    --bg-surface: #1F1F1F;
+    --bg-surface-2: #282828;
+    --bg-hover: #323232;
+    --bg-active: #3D3D3D;
+    --bg-selected: rgba(243, 241, 235, 0.08);
+
+    --text-primary: #EDEBE5;
+    --text-secondary: #B5B3AD;
+    --text-tertiary: #9B988F;
+    --text-disabled: #66635E;
+    --text-on-accent: #0B0A09;
+
+    --accent-solid: #F3F1EB;
+    --accent-hover: #FFFFFF;
+    --accent-soft: rgba(243, 241, 235, 0.14);
+    --accent-ring: rgba(243, 241, 235, 0.38);
+
+    --success-color: #4ADE97;
+    --warning-color: #EEBA5C;
+    --danger-color: #FF8A92;
+    --info-color: #74B7F5;
+
+    --background: 0 0% 8.63%;
+    --foreground: 45 18.18% 91.37%;
+
+    --card: 0 0% 12.16%;
+    --card-foreground: 45 18.18% 91.37%;
+
+    --popover: 0 0% 15.69%;
+    --popover-foreground: 45 18.18% 91.37%;
+
+    --primary: 45 25% 93.73%;
+    --primary-foreground: 30 12% 4%;
+
+    --secondary: 0 0% 19.61%;
+    --secondary-foreground: 45 18.18% 91.37%;
+
+    --muted: 0 0% 15.69%;
+    --muted-foreground: 45 5.13% 69.41%;
+
+    --accent: 0 0% 19.61%;
+    --accent-foreground: 45 18.18% 91.37%;
+
+    --destructive: 355.9 100% 77.06%;
+    --destructive-foreground: 30 12% 4%;
+
+    --border: 45 18.18% 91.37%;
+    --input: 45 18.18% 91.37%;
+    --ring: 45 25% 93.73% / 0.38;
+
+    --sidebar-background: 0 0% 8.63%;
+    --sidebar-foreground: 45 5.13% 69.41%;
+    --sidebar-primary: 45 25% 93.73%;
+    --sidebar-primary-foreground: 30 12% 4%;
+    --sidebar-accent: 0 0% 19.61%;
+    --sidebar-accent-foreground: 45 18.18% 91.37%;
+    --sidebar-border: 45 18.18% 91.37%;
+    --sidebar-ring: 45 25% 93.73% / 0.38;
+
+    --success: 151.2 69.16% 58.04%;
+    --success-foreground: 30 12% 4%;
+    --warning: 38.6 81.11% 64.71%;
+    --warning-foreground: 30 12% 4%;
+    --info: 208.8 86.58% 70.78%;
+    --info-foreground: 30 12% 4%;
+
+    --bento-dot: 45 18.18% 91.37% / 0.015;
+    --bento-border: 45 18.18% 91.37% / 0.06;
+    --bento-hover-shadow: 45 18.18% 91.37% / 0.04;
+    --bento-gradient-via: 45 18.18% 91.37% / 0.02;
+
+    --popup-background: 0 0% 15.69%;
+    --popup-foreground: 45 18.18% 91.37%;
+    --popup-muted: 45 5.13% 69.41%;
+    --popup-border: 45 18.18% 91.37% / 0.06;
+    --scrim: 0 0% 0%;
+    --notification-neutral: 45 18.18% 91.37%;
+    --notification-shadow: 0 12px 36px hsl(0 0% 0% / 0.35);
   }
 
   .dark { color-scheme: dark; }
