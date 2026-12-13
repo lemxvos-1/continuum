@@ -47,6 +47,8 @@ import { StickyNote } from "@/lib/heroicons";
 import { FloatingCreateButton } from "@/components/ui/floating-create-button";
 import { ListSortMenu, type ListSortMode } from "@/components/ui/list-sort-menu";
 import { formatLocalizedDate, formatLocalizedRelativeDate } from "@/lib/date-format";
+import { WorkspaceBulkAssignButton } from "@/components/WorkspaceSwitcher";
+import { RevisitCard } from "@/components/revisit/RevisitCard";
 
 
 import SmoothDrawer from "@/components/ui/smooth-drawer";
@@ -778,6 +780,7 @@ export default function Notes() {
                   <h1 className="mt-2 font-serif text-5xl tracking-tight text-foreground">{t("notes_title")}</h1>
                 </div>
                 <div className="flex flex-wrap items-center justify-end gap-2">
+                  <RevisitCard notes={notes} compact />
                   <Button
                     onClick={handleCreate}
                     className="h-auto gap-2 rounded-full bg-foreground px-6 py-3 text-[15px] font-medium text-background shadow-[0_10px_30px_rgba(0,0,0,0.45)] transition active:scale-95 hover:bg-foreground disabled:opacity-60"
@@ -895,6 +898,15 @@ export default function Notes() {
                       </DropdownMenuItem>
                     </DropdownMenuContent>
                   </DropdownMenu>
+                  <WorkspaceBulkAssignButton
+                    kind="NOTE"
+                    selectedIds={[...selectedIds]}
+                    onApplied={() => {
+                      exitSelectMode();
+                      void queryClient.invalidateQueries({ queryKey: ["notes"] });
+                      void queryClient.invalidateQueries({ queryKey: ["graph"] });
+                    }}
+                  />
                   <Button
                     type="button"
                     variant="destructive"
@@ -1127,6 +1139,7 @@ export default function Notes() {
         onClick={handleCreate}
         onLongPress={() => setQuickCaptureOpen(true)}
         icon={<Plus className="h-4 w-4" />}
+        leadingAction={<RevisitCard notes={notes} compact />}
       />
       <QuickCapture open={quickCaptureOpen} onOpenChange={setQuickCaptureOpen} showTrigger={false} />
 
