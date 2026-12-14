@@ -58,11 +58,11 @@ export default function ForgotPassword() {
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
               required
-              className="w-full bg-transparent border-0 border-b border-border/15 focus:border-border/10 pb-2 text-base outline-none transition-colors"
+              className="h-11 w-full rounded-xl border border-border/10 bg-muted/40 px-3 text-base outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring"
             />
           </div>
 
-          <button type="submit" disabled={loading} className="btn-primary w-full justify-center">
+          <button type="submit" disabled={loading} className="btn-primary h-11 w-full justify-center rounded-xl">
             {loading && <Loader2 className="w-4 h-4 animate-spin" />}
             {loading ? t("au_sending") : t("au_send_recovery_link")}
           </button>

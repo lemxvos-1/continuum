@@ -89,7 +89,7 @@ export default function Login() {
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="mt-1 w-full bg-transparent border-b border-border/15 focus:border-border/60 outline-none py-2 text-sm"
+            className="mt-1 h-11 w-full rounded-xl border border-border/10 bg-muted/40 px-3 text-base outline-none focus-visible:ring-2 focus-visible:ring-ring"
             placeholder="you@continuum.dev"
           />
         </div>
@@ -100,14 +100,14 @@ export default function Login() {
             required
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            className="mt-1 w-full bg-transparent border-b border-border/15 focus:border-border/60 outline-none py-2 text-sm"
+            className="mt-1 h-11 w-full rounded-xl border border-border/10 bg-muted/40 px-3 text-base outline-none focus-visible:ring-2 focus-visible:ring-ring"
             placeholder="••••••••"
           />
         </div>
         <button
           type="submit"
           disabled={loading}
-          className="w-full bg-foreground text-background text-sm font-medium py-2.5 rounded-sm hover:bg-foreground/90 transition disabled:opacity-50 flex items-center justify-center gap-2"
+          className="h-11 w-full bg-foreground text-background text-sm font-medium rounded-xl hover:bg-foreground/90 transition disabled:opacity-50 flex items-center justify-center gap-2"
         >
           {loading && <Loader2 className="h-4 w-4 animate-spin" />}
           {t("au_sign_in")}
@@ -123,7 +123,7 @@ export default function Login() {
       <button
         onClick={handleGoogleLogin}
         disabled={googleLoading}
-        className="w-full border border-border/15 hover:border-border/40 text-sm py-2.5 rounded-sm transition flex items-center justify-center gap-2"
+        className="h-11 w-full border border-border/10 hover:border-border/40 text-sm rounded-xl transition flex items-center justify-center gap-2"
       >
         {googleLoading && <Loader2 className="h-4 w-4 animate-spin" />}
         {t("au_continue_with_google")}
