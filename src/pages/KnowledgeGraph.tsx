@@ -1044,7 +1044,7 @@ export default function KnowledgeGraph() {
                 variant="canvasIcon"
                 size="icon"
                 onClick={() => navigate(-1)}
-                className="border-0 bg-transparent hover:bg-muted"
+                className="continuum-touch-control rounded-xl border-0 bg-transparent hover:bg-muted"
                 aria-label={t("gr_back")}
               >
                 <ArrowLeft className="h-4 w-4" />
@@ -1057,7 +1057,7 @@ export default function KnowledgeGraph() {
                 variant="canvasIcon"
                 size="icon"
                 onClick={() => handleZoom(1)}
-                className="border-0 bg-transparent hover:bg-muted"
+                className="continuum-touch-control rounded-xl border-0 bg-transparent hover:bg-muted"
                 aria-label={t("gr_zoom_in")}
               >
                 <ZoomIn className="h-4 w-4" />
@@ -1067,7 +1067,7 @@ export default function KnowledgeGraph() {
                 variant="canvasIcon"
                 size="icon"
                 onClick={() => handleZoom(-1)}
-                className="border-0 bg-transparent hover:bg-muted"
+                className="continuum-touch-control rounded-xl border-0 bg-transparent hover:bg-muted"
                 aria-label={t("gr_zoom_out")}
               >
                 <ZoomOut className="h-4 w-4" />
@@ -1088,7 +1088,7 @@ export default function KnowledgeGraph() {
                 variant="canvasIcon"
                 size="icon"
                 onClick={() => setShow3D(value => !value)}
-                className="h-9 w-9 border-0 bg-transparent text-xs font-semibold hover:bg-muted"
+                className="continuum-touch-control h-9 w-9 rounded-xl border-0 bg-transparent text-xs font-semibold hover:bg-muted"
                 aria-label={show3D ? t("gr_view_2d") : t("gr_view_3d")}
                 title={show3D ? t("gr_view_2d") : t("gr_view_3d")}
               >
@@ -1107,7 +1107,7 @@ export default function KnowledgeGraph() {
                 variant="canvasIcon"
                 size="icon"
                 onClick={() => setOptionsOpen(true)}
-                className="border-0 bg-transparent hover:bg-muted"
+                className="continuum-touch-control rounded-xl border-0 bg-transparent hover:bg-muted"
                 aria-label={t("gr_open_options")}
               >
                 <Settings className="h-4 w-4" />
@@ -1122,7 +1122,7 @@ export default function KnowledgeGraph() {
             >
               <Card
                 onClick={(e) => e.stopPropagation()}
-                className="flex h-full w-full flex-col overflow-y-auto rounded-none border-0 border-l border-border/10 bg-background/95 p-5 shadow-2xl shadow-black/40 animate-in slide-in-from-right duration-200 sm:w-96 sm:rounded-l-3xl"
+                className="flex h-full w-full flex-col overflow-y-auto rounded-none border-0 border-l border-border/10 bg-background/95 p-5 shadow-2xl shadow-black/40 animate-in slide-in-from-right duration-200 sm:w-96 sm:rounded-l-2xl"
               >
                 <div className="flex items-center justify-between gap-3">
                   <div>
@@ -1134,7 +1134,7 @@ export default function KnowledgeGraph() {
                     variant="canvasIcon"
                     size="icon"
                     onClick={() => setOptionsOpen(false)}
-                    className="h-9 w-9 border-0 bg-muted/60 hover:bg-muted"
+                    className="continuum-touch-control h-9 w-9 rounded-xl border-0 bg-muted/60 hover:bg-muted"
                     aria-label={t("gr_close_options")}
                   >
                     <X className="h-4 w-4" />
@@ -1150,12 +1150,12 @@ export default function KnowledgeGraph() {
                         value={search}
                         onChange={(e) => setSearch(e.target.value)}
                         placeholder={t("gr_search_nodes_placeholder")}
-                        className="pl-10"
+                        className="h-11 rounded-xl bg-muted pl-10"
                       />
                     </div>
                   </div>
 
-                  <Card variant="subtle" className="rounded-3xl border-border/10 bg-card p-3">
+                  <Card variant="subtle" className="rounded-2xl border-border/10 bg-card p-3">
                     <p className="text-[11px] uppercase tracking-[0.24em] text-muted-foreground">{t("gr_type_filters")}</p>
                     <div className="mt-2 flex flex-wrap gap-2">
                       <Badge
@@ -1181,7 +1181,7 @@ export default function KnowledgeGraph() {
                       })}
                     </div>
                   </Card>
-                  <Card variant="subtle" className="rounded-3xl border-border/10 bg-card p-3">
+                  <Card variant="subtle" className="rounded-2xl border-border/10 bg-card p-3">
                     <p className="text-[11px] uppercase tracking-[0.24em] text-muted-foreground">{t("gr_time_range")}</p>
                     <div className="mt-2 flex flex-wrap gap-2">
                       {(["all", "7d", "30d"] as const).map(tf => (
@@ -1197,7 +1197,7 @@ export default function KnowledgeGraph() {
                     </div>
                   </Card>
 
-                  <Card variant="subtle" className="rounded-3xl border-border/10 bg-card p-1">
+                  <Card variant="subtle" className="rounded-2xl border-border/10 bg-card p-1">
                     <p className="px-2 pt-2 text-[11px] uppercase tracking-[0.24em] text-muted-foreground">{t("gr_display_options")}</p>
                     <div className="mt-1 divide-y divide-border/10 px-1 pb-1">
                       <OptionSwitch
@@ -1330,7 +1330,7 @@ export default function KnowledgeGraph() {
             )}
 
             {legendOpen && (
-              <Card className="absolute left-4 top-4 z-20 rounded-3xl border border-border/10 bg-card/85 p-4 text-sm text-foreground backdrop-blur-md shadow-lg shadow-black/30">
+              <Card className="absolute left-4 top-4 z-20 rounded-2xl border border-border/10 bg-card/85 p-4 text-sm text-foreground backdrop-blur-md shadow-lg shadow-black/30">
                 <p className="mb-3 text-xs uppercase tracking-[0.24em] text-muted-foreground">{t("gr_legend")}</p>
                 <div className="grid gap-2">
                   {availableTypes.map(({ label, color, type }) => (

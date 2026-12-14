@@ -113,14 +113,14 @@ export default function GoogleCallback() {
   }, [navigate, refreshUser, setTokens, toast]);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center space-y-4">
+    <div className="flex min-h-screen items-center justify-center bg-background px-4 py-6">
+      <div className="continuum-status-card">
         <Loader2 className="w-8 h-8 animate-spin text-primary mx-auto" />
         <p className="text-sm text-muted-foreground">{t("au_finishing_google_signin")}</p>
         {appLink && (
           <a
             href={appLink}
-            className="inline-flex items-center justify-center rounded-md bg-primary px-5 py-3 text-sm font-medium text-primary-foreground"
+            className="inline-flex items-center justify-center min-h-11 rounded-xl bg-primary px-5 py-3 text-sm font-medium text-primary-foreground"
           >
             Abrir Continuum / Open Continuum
           </a>

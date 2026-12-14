@@ -403,11 +403,31 @@
     @apply hidden lg:block;
   }
   .continuum-list {
-    @apply overflow-hidden rounded-2xl bg-card px-4;
+    @apply overflow-hidden rounded-2xl border border-border/10 bg-card px-4;
   }
   .continuum-list-row {
     @apply relative flex w-full cursor-pointer select-none items-start gap-3 py-4 text-left transition-colors hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary/40;
   }
+  .continuum-section-title {
+    @apply text-lg font-semibold tracking-tight text-foreground;
+  }
+  .continuum-settings-row {
+    @apply flex min-h-16 w-full items-center gap-3 py-4 text-left transition-colors sm:gap-4;
+  }
+  .continuum-status-card {
+    @apply w-full max-w-md space-y-4 rounded-2xl border border-border/10 bg-card p-6 text-center text-foreground shadow-sm sm:p-8;
+  }
+  .continuum-reading h1 {
+    @apply mb-6 border-b border-border/10 pb-6 text-[32px] font-semibold leading-tight lg:text-[40px];
+    font-family: var(--font-ui);
+  }
+  .continuum-reading h2 {
+    @apply mt-8 border-b border-border/10 pb-3 font-semibold;
+    font-family: var(--font-ui);
+  }
+  .continuum-reading h3 { font-family: var(--font-ui); }
+  .continuum-reading table { @apply w-full border-collapse text-left; }
+  .continuum-reading th, .continuum-reading td { @apply border-b border-border/10 px-3 py-3; }
   .continuum-tab-bar {
     @apply flex items-center justify-around gap-1 rounded-[22px] border border-border/10 bg-popover px-2 py-1.5;
     box-shadow: var(--notification-shadow);

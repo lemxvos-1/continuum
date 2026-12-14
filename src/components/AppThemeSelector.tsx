@@ -41,13 +41,13 @@ export function AppThemeSelector() {
   };
 
   return (
-    <div className="group -mx-3 flex h-16 w-[calc(100%+1.5rem)] items-center gap-4 rounded-md px-3 transition-colors hover:bg-secondary/75">
+    <div className="continuum-settings-row group hover:bg-accent/50">
       <SwatchIcon className="h-5 w-5 shrink-0 text-muted-foreground transition-colors group-hover:text-foreground" />
       <span className="min-w-0 flex-1 text-left">
         <span className="block text-sm font-medium text-foreground/80 group-hover:text-foreground">
           {t("profile_theme")}
         </span>
-        <span className="mt-0.5 block truncate text-xs text-muted-foreground">
+        <span className="mt-0.5 block text-xs leading-relaxed text-muted-foreground">
           {t("profile_themeDesc")}
         </span>
       </span>
@@ -60,7 +60,7 @@ export function AppThemeSelector() {
         }}
         onValueChange={handleValueChange}
       >
-        <SelectTrigger className="h-8 w-[140px] text-xs">
+        <SelectTrigger className="continuum-touch-control h-9 w-[120px] shrink-0 rounded-xl text-xs sm:w-[140px]">
           <SelectValue />
         </SelectTrigger>
         <SelectContent>

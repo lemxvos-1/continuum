@@ -44,7 +44,7 @@ export default function ForgotPassword() {
       }
     >
       {sent ? (
-        <div className="border border-border/10 rounded-md p-6 text-sm text-muted-foreground leading-relaxed">
+        <div className="border border-border/10 rounded-2xl bg-muted/40 p-6 text-sm text-muted-foreground leading-relaxed">
           {t("au_recovery_link_on_way")} <span className="text-foreground">{email}</span>. {t("au_if_not_arrive_check_spam")}
         </div>
       ) : (

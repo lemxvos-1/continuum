@@ -32,7 +32,7 @@ export function TrackingListPage({ kind }: { kind: "PROJECT" | "ACTIVITY" }) {
     <AppLayout>
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-6 sm:px-6 lg:flex-row lg:items-start lg:gap-10 lg:px-8 lg:py-10">
         <main className="min-w-0 flex-1">
-          <header className="mb-6">
+          <header className="mb-6 border-b border-border/10 pb-5">
             <div className="flex items-end justify-between gap-4">
               <div className="min-w-0">
                 <p className="continuum-page-eyebrow text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">

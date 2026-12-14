@@ -4,7 +4,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const cardVariants = cva(
-  "rounded-2xl border-0 bg-card text-card-foreground shadow-[var(--shadow-xs)]",
+  "rounded-2xl border border-border/10 bg-card text-card-foreground shadow-sm",
   {
     variants: {
       variant: {
