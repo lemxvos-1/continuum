@@ -113,7 +113,7 @@ export function SubscriptionScreen({
         )}
 
         {planDetails && planDetails.length > 0 && (
-          <dl className="mt-5 grid w-full grid-cols-2 gap-x-5 gap-y-4 rounded-2xl border border-border/10 bg-muted/40 p-4">
+          <dl className="mt-5 grid w-full grid-cols-2 gap-x-5 gap-y-4 rounded-2xl bg-muted/40 p-4">
             {planDetails.map((detail) => (
               <div key={detail.label} className="min-w-0">
                 <dt className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">{detail.label}</dt>

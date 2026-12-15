@@ -64,7 +64,7 @@ export default function VaultDownload() {
   return (
     <AppLayout>
       <div className="flex flex-col items-center justify-center min-h-[calc(100vh-3.5rem)] px-4 text-center">
-        <Card className="max-w-xl w-full rounded-2xl border-border/10 bg-card p-6 shadow-sm sm:p-8">
+        <Card className="max-w-xl w-full rounded-2xl bg-card p-6 sm:p-8">
           <div className="flex flex-col items-center gap-4">
             {status === "loading" && (
               <>

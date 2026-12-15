@@ -197,7 +197,7 @@ function MemoryCard({ item, onOpen }: { item: MemoryItem; onOpen: () => void }) 
     <button
       type="button"
       onClick={onOpen}
-      className="group flex min-w-[260px] flex-col overflow-hidden rounded-2xl border border-border/10 bg-card text-left transition-colors hover:border-border/25 hover:bg-accent/30 sm:min-w-0"
+      className="group flex min-w-[260px] flex-col overflow-hidden rounded-2xl bg-card text-left transition-colors hover:bg-accent/30 sm:min-w-0"
       aria-label={`${t("ins_memories_view_note")}: ${item.title}`}
     >
       {imageVisible && item.imageUrl && (

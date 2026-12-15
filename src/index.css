@@ -403,7 +403,12 @@
     @apply hidden lg:block;
   }
   .continuum-list {
-    @apply overflow-hidden rounded-2xl border border-border/10 bg-card px-4;
+    @apply overflow-hidden rounded-xl bg-card px-4;
+  }
+  .continuum-list > :not([hidden]) ~ :not([hidden]) {
+    border-top-width: 0.5px;
+    border-bottom-width: 0;
+    border-color: hsl(var(--border) / 0.1);
   }
   .continuum-list-row {
     @apply relative flex w-full cursor-pointer select-none items-start gap-3 py-4 text-left transition-colors hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary/40;
@@ -414,22 +419,25 @@
   .continuum-settings-row {
     @apply flex min-h-16 w-full items-center gap-3 py-4 text-left transition-colors sm:gap-4;
   }
+  .continuum-settings-row .continuum-settings-value {
+    @apply h-9 w-auto max-w-[140px] shrink-0 justify-end gap-2 rounded-lg border-0 bg-transparent px-1 text-sm text-muted-foreground shadow-none focus:ring-2 focus:ring-inset focus:ring-ring focus:ring-offset-0;
+  }
   .continuum-status-card {
-    @apply w-full max-w-md space-y-4 rounded-2xl border border-border/10 bg-card p-6 text-center text-foreground shadow-sm sm:p-8;
+    @apply w-full max-w-md space-y-4 rounded-2xl bg-card p-6 text-center text-foreground sm:p-8;
   }
   .continuum-reading h1 {
-    @apply mb-6 border-b border-border/10 pb-6 text-[32px] font-semibold leading-tight lg:text-[40px];
+    @apply mb-6 text-[32px] font-semibold leading-tight lg:text-[40px];
     font-family: var(--font-ui);
   }
   .continuum-reading h2 {
-    @apply mt-8 border-b border-border/10 pb-3 font-semibold;
+    @apply mt-8 mb-3 font-semibold;
     font-family: var(--font-ui);
   }
   .continuum-reading h3 { font-family: var(--font-ui); }
   .continuum-reading table { @apply w-full border-collapse text-left; }
   .continuum-reading th, .continuum-reading td { @apply border-b border-border/10 px-3 py-3; }
   .continuum-tab-bar {
-    @apply flex items-center justify-around gap-1 rounded-[22px] border border-border/10 bg-popover px-2 py-1.5;
+    @apply flex items-center justify-around gap-1 rounded-[22px] bg-popover px-2 py-1.5;
     box-shadow: var(--notification-shadow);
   }
   @supports (backdrop-filter: blur(20px)) {

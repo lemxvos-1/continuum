@@ -4,3 +4,4 @@
 - Use continuum-settings-row, continuum-status-card and continuum-reading for preferences, auth status and Markdown pages; this prevents one-off visual treatments.
 - Use pointer-coarse CSS for comfortable touch targets without making dense desktop controls oversized.
 - Visual revisions must not change journal persistence, search rules, account access or workspace behavior.
+- Group content with borderless semantic surfaces and inset hairline separators; reserve outlines for functional controls and visible focus, not decorative card frames.

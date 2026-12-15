@@ -987,7 +987,7 @@ export default function Notes() {
                         type="button"
                         variant="ghost"
                         size="sm"
-                        className="group mb-5 flex w-full items-center justify-between border-b border-border/10 pb-2 text-left normal-case"
+                        className="group mb-2 flex w-full items-center justify-between pb-2 text-left normal-case"
                         onClick={() => toggleMonth(key)}
                       >
                         <span className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground group-hover:text-muted-foreground">

@@ -73,7 +73,7 @@ export function LanguageSelector({ compact = false }: Props) {
         onOpenChange={handleOpenChange}
         onValueChange={handleValueChange}
       >
-        <SelectTrigger className="continuum-touch-control h-9 w-[120px] shrink-0 rounded-xl text-xs sm:w-[140px]">
+        <SelectTrigger className="continuum-touch-control continuum-settings-value">
           <SelectValue />
         </SelectTrigger>
         <SelectContent>

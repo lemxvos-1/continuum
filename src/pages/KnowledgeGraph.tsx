@@ -1038,7 +1038,7 @@ export default function KnowledgeGraph() {
       <div className="flex h-dvh flex-col overflow-hidden">
         <div className="relative flex min-h-0 flex-1 flex-col">
           {!empty && (
-            <div className="absolute right-4 top-4 z-30 flex flex-col items-center gap-1 rounded-2xl border border-border/10 bg-card/70 p-1.5 backdrop-blur-md">
+            <div className="absolute right-4 top-4 z-30 flex flex-col items-center gap-1 rounded-2xl bg-card/70 p-1.5 backdrop-blur-md">
               <Button
                 type="button"
                 variant="canvasIcon"
@@ -1330,7 +1330,7 @@ export default function KnowledgeGraph() {
             )}
 
             {legendOpen && (
-              <Card className="absolute left-4 top-4 z-20 rounded-2xl border border-border/10 bg-card/85 p-4 text-sm text-foreground backdrop-blur-md shadow-lg shadow-black/30">
+              <Card className="absolute left-4 top-4 z-20 rounded-2xl bg-card/85 p-4 text-sm text-foreground backdrop-blur-md shadow-lg shadow-black/30">
                 <p className="mb-3 text-xs uppercase tracking-[0.24em] text-muted-foreground">{t("gr_legend")}</p>
                 <div className="grid gap-2">
                   {availableTypes.map(({ label, color, type }) => (

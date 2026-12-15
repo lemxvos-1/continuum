@@ -550,7 +550,7 @@ export default function EntityDetail() {
 
             {isHabit && (
               <EntitySection title={t("ent_section_tracking")}>
-                <div className="space-y-4 rounded-2xl border border-border/10 bg-card p-4">
+                <div className="space-y-4 rounded-2xl bg-card p-4">
                   <Button
                     className="h-11 w-full rounded-xl"
                     variant={trackedToday ? "outline" : "default"}

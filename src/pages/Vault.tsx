@@ -345,7 +345,7 @@ export default function Vault() {
 
 
           {/* Indicador de Espaço Sutil (Removido o bloco chamativo) */}
-          <div className="mb-6 rounded-2xl border border-border/10 bg-card p-5">
+          <div className="mb-6 rounded-2xl bg-card p-5">
             <div className="flex items-center justify-between text-[11px] font-mono text-muted-foreground mb-2">
               <div className="flex items-center gap-1.5">
                 <HardDrive className="w-3 h-3 text-muted-foreground" />

@@ -126,7 +126,7 @@ export default function EditorSettingsPage() {
 
           <div className="pointer-events-none absolute inset-x-0 bottom-[calc(6rem+var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px)))] flex flex-col items-center gap-2 px-3 lg:bottom-6">
             {panel && (
-              <div className="pointer-events-auto w-full max-w-md max-h-[45dvh] overflow-y-auto rounded-2xl border border-border/10 bg-background/80 px-4 shadow-lg backdrop-blur-xl animate-in fade-in slide-in-from-bottom-2">
+              <div className="pointer-events-auto w-full max-w-md max-h-[45dvh] overflow-y-auto rounded-2xl bg-background/80 px-4 shadow-lg backdrop-blur-xl animate-in fade-in slide-in-from-bottom-2">
                 {panel === "text" ? (
                   <div className="divide-y divide-border/10 py-2">
                     <div className="flex items-center justify-between gap-3 py-3">

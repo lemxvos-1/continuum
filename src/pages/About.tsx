@@ -10,7 +10,7 @@ export default function About() {
       <div className="mx-auto max-w-3xl">
         <PageBackButton />
 
-        <article className="markdown-content continuum-reading rounded-2xl border border-border/10 bg-card p-5 sm:p-8">
+        <article className="markdown-content continuum-reading py-5 sm:py-8">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>
             {aboutContent}
           </ReactMarkdown>
