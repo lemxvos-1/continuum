@@ -32,13 +32,13 @@ export function TrackingListPage({ kind }: { kind: "PROJECT" | "ACTIVITY" }) {
     <AppLayout>
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-6 sm:px-6 lg:flex-row lg:items-start lg:gap-10 lg:px-8 lg:py-10">
         <main className="min-w-0 flex-1">
-          <header className="mb-0 lg:mb-6 lg:border-b lg:border-border/10 lg:pb-5">
+          <header className="mb-6 border-b border-border/10 pb-5">
             <div className="flex items-end justify-between gap-4">
               <div className="min-w-0">
-                <p className="sr-only">
+                <p className="continuum-page-eyebrow text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
                   {kind === "PROJECT" ? t("tm_project") : t("tm_activity")}
                 </p>
-                <h1 className="sr-only">{t(`${p}_title`)}</h1>
+                <h1 className="continuum-page-title mt-1">{t(`${p}_title`)}</h1>
                 <p className="hidden mt-2 text-sm text-muted-foreground lg:block">{t(`${p}_subtitle`)}</p>
               </div>
               <Button

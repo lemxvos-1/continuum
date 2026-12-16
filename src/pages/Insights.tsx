@@ -417,7 +417,7 @@ export default function Insights() {
     <AppLayout>
       <div className="relative min-h-full">
         <main className="mx-auto min-h-full w-full max-w-5xl px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
-            <header className="sr-only"><h1>{t("nav_insights")}</h1></header>
+            <header className="mb-6"><h1 className="continuum-page-title">{t("nav_insights")}</h1></header>
             {/* Evolução do score */}
             <div className="mb-6 lg:mb-8">
               <ScoreEvolutionSection />

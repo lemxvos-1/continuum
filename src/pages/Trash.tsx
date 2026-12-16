@@ -58,10 +58,10 @@ export default function Trash() {
   return (
     <AppLayout>
       <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
-        <header className={items.length ? "mb-6 flex flex-wrap items-end justify-between gap-4" : "mb-0 lg:mb-6"}>
+        <header className="mb-6 flex flex-wrap items-end justify-between gap-4">
           <div className="min-w-0">
-            <p className="sr-only">{s.eyebrow}</p>
-            <h1 className="sr-only">{s.title}</h1>
+            <p className="continuum-page-eyebrow text-[10px] uppercase tracking-[0.32em] text-muted-foreground">{s.eyebrow}</p>
+            <h1 className="continuum-page-title mt-1">{s.title}</h1>
             <p className="hidden mt-2 text-sm text-muted-foreground lg:block">{s.sub}</p>
           </div>
           {!!items.length && (

@@ -286,7 +286,7 @@ export default function SettingsPage() {
   return (
     <AppLayout>
       <div className="mx-auto max-w-5xl space-y-7 px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
-        <header className="sr-only"><h1>{t("nav_settings")}</h1></header>
+        <header><h1 className="continuum-page-title">{t("nav_settings")}</h1></header>
         {/* 1. Conta e Assinatura */}
         <Section title={title("account")}>
           <ActionRow icon={VisionIcon} label={t("profile_continuumSubscription")} onClick={() => setSubscriptionOpen(true)} />

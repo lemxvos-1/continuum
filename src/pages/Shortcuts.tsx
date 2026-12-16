@@ -81,7 +81,7 @@ export default function Shortcuts() {
           <Link to="/settings"><ArrowLeftIcon className="h-4 w-4" />{t("tips_back")}</Link>
         </Button>
         <header className="mb-8">
-          <h1 className="sr-only">{t("tips_title")}</h1>
+          <h1 className="continuum-page-title">{t("tips_title")}</h1>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{t("tips_intro")}</p>
         </header>
         <Tabs defaultValue={defaultTab}>

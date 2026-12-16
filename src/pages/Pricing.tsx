@@ -65,8 +65,8 @@ export default function Pricing() {
       <div className="mx-auto max-w-3xl">
         <PageBackButton />
 
-        <p className="sr-only">{t("bill_pricing_plans")}</p>
-        <h1 className="sr-only">
+        <p className="text-[10px] uppercase tracking-[0.32em] text-muted-foreground">{t("bill_pricing_plans")}</p>
+        <h1 className="continuum-page-title mt-2">
           {t("bill_simple_pricing")}
         </h1>
         <p className="mt-4 max-w-xl text-sm leading-7 text-muted-foreground">
