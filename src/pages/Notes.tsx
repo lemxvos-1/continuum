@@ -773,11 +773,11 @@ export default function Notes() {
           {/* ─── Main ────────────────────────────────────────────── */}
           <main className="min-w-0 flex-1">
             {/* Header (desktop) */}
-            <header className="mb-6">
+            <header className={limitMsg ? "mb-6" : "mb-0 lg:mb-6"}>
               <div className="flex items-end justify-between gap-4">
                 <div className="min-w-0">
-                  <p className="continuum-page-eyebrow text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">{viewLabel}</p>
-                  <h1 className="continuum-page-title mt-1">{t("notes_title")}</h1>
+                  <p className="sr-only">{viewLabel}</p>
+                  <h1 className="sr-only">{t("notes_title")}</h1>
                 </div>
                 <div className="hidden flex-wrap items-center justify-end gap-2 lg:flex">
                   <RevisitCard notes={notes} compact />

@@ -329,12 +329,12 @@ export default function Vault() {
       <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
         <main className="min-w-0 flex-1">
           
-          <header className="mb-8">
+          <header className="mb-0 lg:mb-8">
             <div className="min-w-0">
-              <p className="continuum-page-eyebrow text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
+              <p className="sr-only">
                 {t("gr_vault_title")}
               </p>
-              <h1 className="continuum-page-title mt-1">
+              <h1 className="sr-only">
                 {t("vault_title")}
               </h1>
             </div>
