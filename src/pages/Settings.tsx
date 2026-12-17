@@ -118,7 +118,7 @@ function ActionRow({ icon: Icon, label, description, onClick, href, disabled = f
     </>
   );
   const className =
-    "continuum-settings-row group hover:bg-accent/50 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-60";
+    "continuum-settings-row group hover:bg-accent/50 hover:text-foreground active:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-60";
 
   if (href) {
     const external = href.startsWith("http");
