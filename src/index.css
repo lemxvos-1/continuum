@@ -13,10 +13,10 @@
 @layer base {
   :root {
     /* --- Continuum raw tokens (source of truth) --- */
-    --bg-base: #000000;
+    --bg-base: #0C0C0C;
     --graph-node: #ffffff;
     --graph-muted: #454545;
-    --bg-surface: #0E0E0E;
+    --bg-surface: #141414;
     --bg-surface-2: #171717;
     --bg-hover: #222222;
     --bg-active: #2D2D2D;
@@ -58,10 +58,10 @@
     --font-mono-stack: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
     /* --- shadcn bridge (HSL) --- */
-    --background: 0 0% 0%;
+    --background: 0 0% 4.7%;
     --foreground: 45 16% 90.2%;
 
-    --card: 0 0% 5.49%;
+    --card: 0 0% 7.8%;
     --card-foreground: 45 16% 90.2%;
 
     --popover: 0 0% 9.02%;
@@ -89,7 +89,7 @@
 
     --radius: 0.75rem;
 
-    --sidebar-background: 0 0% 0%;
+    --sidebar-background: 0 0% 4.7%;
     --sidebar-foreground: 45 4.44% 64.71%;
     --sidebar-primary: 45 25% 93.73%;
     --sidebar-primary-foreground: 30 12% 4%;
