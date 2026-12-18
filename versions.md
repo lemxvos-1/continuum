@@ -4,6 +4,16 @@ Every notable change to Continuum, from the first release to the latest version.
 
 ---
 
+v1.4.2 — Dec 18, 2026
+
+- Appearance: Unified navigation, lists, settings and dialogs across the app, with cleaner surfaces and subtle separators.
+- Themes: Charcoal now uses the former Classic palette and is the default; Classic is now Black, with pure black backgrounds and an OLED scrolling notice.
+- Touch: Removed lingering highlights after taps while preserving mouse and keyboard feedback.
+- Reading: Simplified page headings and improved readability on desktop and mobile.
+- Google Sign-in: Login errors now stay visible with details and a retry button.
+
+---
+
 v1.4.1 — Dec 02, 2026
 
 - Notes: Added daily review with spaced repetition, unfinished thoughts and time capsules, plus a Settings toggle.

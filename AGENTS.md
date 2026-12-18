@@ -5,3 +5,4 @@
 - Use pointer-coarse CSS for comfortable touch targets without making dense desktop controls oversized.
 - Visual revisions must not change journal persistence, search rules, account access or workspace behavior.
 - Group content with borderless semantic surfaces and inset hairline separators; reserve outlines for functional controls and visible focus, not decorative card frames.
+- Keep CLASSIC as Black's persisted API value, CHARCOAL as the default, and theme-black as its visual override; existing server preferences must stay compatible.

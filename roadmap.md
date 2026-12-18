@@ -1,4 +1,5 @@
-# Correção da linguagem visual
-- [x] Remover molduras decorativas das listas, cartões e barra inferior; preservar separadores e foco.
-- [x] Simplificar seletores de Ajustes e páginas de leitura.
-- [x] Conferir listas, Ajustes, Insights, Cofre e páginas auxiliares no navegador em claro/escuro e desktop/celular; 99 testes passaram.
+# Temas, versões e login Google
+- [ ] Usar as cores atuais do Classic no Charcoal padrão; Black com preto absoluto e aviso.
+- [ ] Atualizar versions.md de forma enxuta, sem repetir mudanças já publicadas.
+- [ ] Investigar retorno Google da PWA e informar a configuração exigida no Console; usuário vê um erro, sem mensagem completa.
+- [ ] Conferir temas, aviso, changelog e testes; salvar alterações.

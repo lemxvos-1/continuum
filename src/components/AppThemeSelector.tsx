@@ -4,6 +4,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { useTheme } from "@/contexts/ThemeContext";
 import { useToast } from "@/hooks/use-toast";
 import { APP_THEMES } from "@/lib/app-theme";
+import { InfoPopover } from "@/components/ui/info-popover";
 import {
   Select,
   SelectContent,
@@ -51,6 +52,7 @@ export function AppThemeSelector() {
           {t("profile_themeDesc")}
         </span>
       </span>
+      {theme === "CLASSIC" && <InfoPopover description={t("profile_themeBlackWarning")} />}
       <Select
         value={theme}
         open={open}
@@ -64,11 +66,11 @@ export function AppThemeSelector() {
           <SelectValue />
         </SelectTrigger>
         <SelectContent>
-          <SelectItem value="CLASSIC" className="text-xs" onSelect={(event) => event.preventDefault()}>
-            {t("profile_themeClassic")}
-          </SelectItem>
           <SelectItem value="CHARCOAL" className="text-xs" onSelect={(event) => event.preventDefault()}>
             {t("profile_themeCharcoal")}
+          </SelectItem>
+          <SelectItem value="CLASSIC" className="text-xs" onSelect={(event) => event.preventDefault()}>
+            {t("profile_themeClassic")}
           </SelectItem>
           <SelectItem value="LIGHT" className="text-xs" onSelect={(event) => event.preventDefault()}>
             {t("profile_themeLight")}

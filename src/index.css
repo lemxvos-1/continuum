@@ -204,88 +204,13 @@
 
   }
 
-  .dark.theme-charcoal {
-    --bg-base: #161616;
-    --graph-node: #EDEBE5;
-    --graph-muted: #4A4A4A;
-    --bg-surface: #1F1F1F;
-    --bg-surface-2: #282828;
-    --bg-hover: #323232;
-    --bg-active: #3D3D3D;
-    --bg-selected: rgba(243, 241, 235, 0.08);
-
-    --text-primary: #EDEBE5;
-    --text-secondary: #B5B3AD;
-    --text-tertiary: #9B988F;
-    --text-disabled: #66635E;
-    --text-on-accent: #0B0A09;
-
-    --accent-solid: #F3F1EB;
-    --accent-hover: #FFFFFF;
-    --accent-soft: rgba(243, 241, 235, 0.14);
-    --accent-ring: rgba(243, 241, 235, 0.38);
-
-    --success-color: #4ADE97;
-    --warning-color: #EEBA5C;
-    --danger-color: #FF8A92;
-    --info-color: #74B7F5;
-
-    --background: 0 0% 8.63%;
-    --foreground: 45 18.18% 91.37%;
-
-    --card: 0 0% 12.16%;
-    --card-foreground: 45 18.18% 91.37%;
-
-    --popover: 0 0% 15.69%;
-    --popover-foreground: 45 18.18% 91.37%;
-
-    --primary: 45 25% 93.73%;
-    --primary-foreground: 30 12% 4%;
-
-    --secondary: 0 0% 19.61%;
-    --secondary-foreground: 45 18.18% 91.37%;
-
-    --muted: 0 0% 15.69%;
-    --muted-foreground: 45 5.13% 69.41%;
-
-    --accent: 0 0% 19.61%;
-    --accent-foreground: 45 18.18% 91.37%;
-
-    --destructive: 355.9 100% 77.06%;
-    --destructive-foreground: 30 12% 4%;
-
-    --border: 45 18.18% 91.37%;
-    --input: 45 18.18% 91.37%;
-    --ring: 45 25% 93.73% / 0.38;
-
-    --sidebar-background: 0 0% 8.63%;
-    --sidebar-foreground: 45 5.13% 69.41%;
-    --sidebar-primary: 45 25% 93.73%;
-    --sidebar-primary-foreground: 30 12% 4%;
-    --sidebar-accent: 0 0% 19.61%;
-    --sidebar-accent-foreground: 45 18.18% 91.37%;
-    --sidebar-border: 45 18.18% 91.37%;
-    --sidebar-ring: 45 25% 93.73% / 0.38;
-
-    --success: 151.2 69.16% 58.04%;
-    --success-foreground: 30 12% 4%;
-    --warning: 38.6 81.11% 64.71%;
-    --warning-foreground: 30 12% 4%;
-    --info: 208.8 86.58% 70.78%;
-    --info-foreground: 30 12% 4%;
-
-    --bento-dot: 45 18.18% 91.37% / 0.015;
-    --bento-border: 45 18.18% 91.37% / 0.06;
-    --bento-hover-shadow: 45 18.18% 91.37% / 0.04;
-    --bento-gradient-via: 45 18.18% 91.37% / 0.02;
-
-    --popup-background: 0 0% 15.69%;
-    --popup-foreground: 45 18.18% 91.37%;
-    --popup-muted: 45 5.13% 69.41%;
-    --popup-border: 45 18.18% 91.37% / 0.06;
-    --scrim: 0 0% 0%;
-    --notification-neutral: 45 18.18% 91.37%;
-    --notification-shadow: 0 12px 36px hsl(0 0% 0% / 0.35);
+  /* Charcoal inherits the former Classic palette from :root. */
+  .dark.theme-black {
+    --bg-base: #000000;
+    --bg-surface: #0E0E0E;
+    --background: 0 0% 0%;
+    --card: 0 0% 5.49%;
+    --sidebar-background: 0 0% 0%;
   }
 
   .dark { color-scheme: dark; }
